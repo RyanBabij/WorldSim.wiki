@@ -7,5 +7,14 @@ Before playing, you must generate a world. The world generator primarily deals w
 ## World Size
 Currently world size is restricted to powers of 2 (+ 1) in order to work nicely with the fractal algorithms. I could modify it to work with non-powers of 2, but that is not a priority.
 
-## Test
-Test
+A quick reference for comparison:
+
+* 129 - Germany
+* 257 - Mongolia
+* 513 - Australia
+* 1025 - USA + Canada + Mexico + Greenland
+* 2049 - 20% of earth's surface area.
+* 4097 - 80% of earth's surface area.
+
+## Fragmentation
+Increases the likelihood of the land being broken up into more islands and continents. Generally a value of 0 is good for normal gameplay.
