@@ -2,8 +2,8 @@ Code documentation will go here.
 
 List of source files:
          
-Character.cpp, Character.hpp
-Civ.cpp, Civ.hpp
+Character.cpp, Character.hpp\
+Civ.cpp, Civ.hpp\
 CompileCount.hpp         
 Coordinate2D.hpp
 Culture.hpp
