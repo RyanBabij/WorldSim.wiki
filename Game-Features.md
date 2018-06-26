@@ -16,5 +16,7 @@ A quick reference for comparison:
 * 2049 - 20% of earth's surface area.
 * 4097 - 80% of earth's surface area.
 
+I doubt most games will benefit from going beyond 1025. Even though it would technically be possible to simulate at 1:1, it would probably make the game boring. Therefore some scaling will likely be used to move points of interest closer together.
+
 ## Fragmentation
 Increases the likelihood of the land being broken up into more islands and continents. Generally a value of 0 is good for normal gameplay.
