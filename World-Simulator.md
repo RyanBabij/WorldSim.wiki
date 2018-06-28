@@ -10,10 +10,10 @@ In our world it took millions of years for humans to progress from tribes to civ
 # Civilisations
 Once a tribe builds their first settlement, they become a civilisation, capable of building armies, researching tech, exploring, and founding new settlements. Each tribe will found it's own independent civilisation, but over time these will merge together into larger civilisations, kingdoms and empires. From this point the world will basically simulate something similar to what we see in something like Europa Universalis.
 
-The duration of this period will probably be 1-2,000 years. This will create a history good enough for most people. Creating too complex of a history will probably just make things confusing.
+The duration of this period will probably be 1-2,000 years. This will create a history good enough for most people. Creating too complex of a history will probably just make things confusing. Once the player has simulated an amount of time they are happy with, they will then be able to interact with the world and explore the procedurally generated world.
 
 # Interactivity
-At some point I will need to add in an ability to actually control a character inside the world. This will probably be closely-tied with the World Simulator, and it should be possible to transition between the two features.
+At some point I will need to add in an ability to actually control a character inside the world. This will probably be closely-tied with the World Simulator, and it should be possible to transition between the two features. I will probably implement a very basic version of this feature to get things started. Probably just an ability to walk around and uncover the map.
 
 # GUI
 
