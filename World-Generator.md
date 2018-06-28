@@ -71,3 +71,6 @@ Ability to zoom into global tiles to see the local maps.
 
 ### Realism (tectonics, weather, ocean currents, etc)
 Maybe some of these features will be introduced later, but they will not be necessary for good gameplay.
+
+### 3D
+Technically it is possible to create a 3D interface over the game, but I won't be doing this because I don't have time/skills for 3D modelling, animations, etc.
