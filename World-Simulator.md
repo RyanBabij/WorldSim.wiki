@@ -43,3 +43,7 @@ Increment time by a year.
 
 # +D
 Increment time by a decade. This can take a long time in some cases. The time increments in a thread, and you can stop it by pressing ESC. This is the longest increment.
+
+# Technology
+
+The game is generally only intended to simulate up to a late medieval period of history. However there is not too much reason why it wouldn't be possible to go beyond that point in the future.
