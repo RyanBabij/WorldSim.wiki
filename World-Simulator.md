@@ -38,4 +38,4 @@ Increment time by a month.
 Increment time by a year.
 
 # +D
-Increment time by a decade. This can take a long time in some cases. The time increments in a thread, and you can stop it by pressing ESC.
+Increment time by a decade. This can take a long time in some cases. The time increments in a thread, and you can stop it by pressing ESC. This is the longest increment.
