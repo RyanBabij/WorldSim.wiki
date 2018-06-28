@@ -61,3 +61,6 @@ Will load a world file for you to use.
 
 ### Map editing
 Ability to paint terrain to create your own maps.
+
+## Biomes
+Better control over biome generation.
