@@ -1,5 +1,7 @@
 This is the WorldSim wiki. I will put some more in-depth information here, including code documentation and also features.
 
+Note: The project does not have a release yet, and also won't compile without some DLLs.
+
 For now, here's some screenshots.
 
 The World Generator:
