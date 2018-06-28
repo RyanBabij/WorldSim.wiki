@@ -73,4 +73,4 @@ Ability to zoom into global tiles to see the local maps.
 Maybe some of these features will be introduced later, but they will not be necessary for good gameplay.
 
 ### 3D
-Technically it is possible to create a 3D interface over the game, but I won't be doing this because I don't have time/skills for 3D modelling, animations, etc.
+Technically it is possible to create a 3D interface over the game, but I won't be doing this because I don't have time/skills for 3D modelling, animations, etc. The only thing I would be interested in is a 3D projection of the map onto a sphere, because this would resolve wrapping issues. But it would be very difficult to implement.
