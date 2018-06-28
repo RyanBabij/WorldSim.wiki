@@ -10,3 +10,32 @@ Once a tribe builds their first settlement, they become a civilisation, capable 
 
 # Interactivity
 At some point I will need to add in an ability to actually control a character inside the world. This will probably be closely-tied with the World Simulator, and it should be possible to transition between the two features.
+
+# GUI
+
+## T2
+This button toggles the territory overlay.
+
+## B
+This button shows a table of all biomes in the game. All biomes are named.
+
+## C
+This button shows a table of all characters in the game. Obviously there will be a lot of them, so it will be necessary to search, filter, sort, etc. This menu also leads to the "Character Sheet", where you may read the stats of the individual character you select. The game tracks family, relationships, stats, etc.
+
+## W
+This button displays world info. Right now it shows a table of all landmasses.
+
+## T
+This button displays a table of all tribes in the game. You will be able to see the characters in each tribe, their resources, their population, etc.
+
+# +D
+Increment time by a single day. Currently this is the smallest increment.
+
+# +M
+Increment time by a month.
+
+# +Y
+Increment time by a year.
+
+# +D
+Increment time by a decade. This can take a long time in some cases. The time increments in a thread, and you can stop it by pressing ESC.
