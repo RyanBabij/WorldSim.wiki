@@ -1,7 +1,3 @@
-Game features will go here.
-
-# World Generator
-
 Before playing, you must generate a world. The world generator primarily deals with creating landmasses, biomes, and also spawning starting tribes. There are currently several options to customise the world you create:
 
 ## World Size
