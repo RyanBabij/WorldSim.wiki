@@ -8,7 +8,7 @@ This part of the game will not be too complex. The purpose is to lay down founda
 In our world it took millions of years for humans to progress from tribes to civilisations, but I will abstract it down to a few hundred years to keep it manageable. There will be a lot of tribes. Australia for example had over 500 Aboriginal tribes, North America has 562 Native American tribes. I will not make things that complex, but there will be enough to create interesting variety.
 
 # Civilisations
-Once a tribe builds their first settlement, they become a civilisation, capable of building armies, researching tech, exploring, and founding new settlements. Each tribe will found it's own independent civilisation, but over time these will merge together into larger civilisations, kingdoms and empires. From this point the world will basically simulate something similar to what we see in something like Europa Universalis.
+Once a tribe builds their first settlement, they become a civilisation, capable of building armies, researching tech, exploring, founding new settlements, fighting wars, etc. Each tribe will found its own independent city-state, but over time these will merge together into larger civilisations, kingdoms and empires. From this point the world will basically simulate something similar to what we see in something like Europa Universalis.
 
 The duration of this period will probably be 1-2,000 years. This will create a history good enough for most people. Creating too complex of a history will probably just make things confusing. Once the player has simulated an amount of time they are happy with, they will then be able to interact with the world and explore the procedurally generated world.
 
