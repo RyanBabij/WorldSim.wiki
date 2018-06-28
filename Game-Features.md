@@ -20,3 +20,44 @@ I doubt most games will benefit from going beyond 1025. Even though it would tec
 
 ## Fragmentation
 Increases the likelihood of the land being broken up into more islands and continents. Generally a value of 0 is good for normal gameplay.
+
+##Island Mode
+Ensures that all border tiles of the map will be ocean. Can be useful if you don't want to deal with wrapping in your game.
+
+##Wrap-X
+The world will match up along the left and right edge of the map.
+
+##Wrap-Y
+The world will match up along the top and bottom edge of the map. This is probably not a useful feature if you are assuming your world is on a sphere, because Y-wrapping does not work as simply as X-wrapping. Normally you should just have impassable terrain on the top and bottom of the map to eliminate the need to deal with this issue.
+
+##Land Percent
+The percentage of the map that is land. For Earth this value would be 29%. For games it's probably worthwhile setting it higher for more interesting gameplay. Oh and it might be backwards, I can't remember.
+
+##Civs
+Civs are tribes that have evolved to become sedentary. They have villages, cities, armies, etc.1
+
+##Tribes
+Tribes are nomadic groups of people. They wander the map as units until certain circumstances cause them to become sedentary civilisations. This parameter will be changed to "Human Tribes". Humans will be good at technology.
+
+##Dwarven Tribes
+The game will have 3 races. The Dwarves will mostly live in mountains and will be experts at metalworking and mining.
+
+##Elven Tribes
+The Elves will generally not be sedentary, and will generally live in forest and jungle biomes. They will be good at magic.
+
+##Generate
+Generate a new world with the given parameters.
+
+##Simulate World
+Progresses to to simulation phase of the game.
+
+##Export World Data
+Save the world data to a file.
+
+##Load World (todo)
+Will load a world file for you to use.
+
+##Planned additional features
+
+###Map editing
+Ability to paint terrain to create your own maps.
