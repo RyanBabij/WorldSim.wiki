@@ -5,7 +5,7 @@ Initially I just wanted to start with sedentary civilisations, but that would mi
 
 This part of the game will not be too complex. The purpose is to lay down foundations of what will become procedurally generated cultures between the civilisations, and even within civilisations. Tribalism is still relevant in our modern world. For example many developing countries are still divided into tribes, and even in developed countries you have subdivision along cultural lines.
 
-In our world it took millions of years for humans to progress from tribes to civilisations, but I will abstract it down to a few hundred years to keep it manageable.
+In our world it took millions of years for humans to progress from tribes to civilisations, but I will abstract it down to a few hundred years to keep it manageable. There will be a lot of tribes. Australia for example had over 500 Aboriginal tribes, North America has 562 Native American tribes. I will not make things that complex, but there will be enough to create interesting variety.
 
 # Civilisations
 Once a tribe builds their first settlement, they become a civilisation, capable of building armies, researching tech, exploring, and founding new settlements. Each tribe will found it's own independent civilisation, but over time these will merge together into larger civilisations, kingdoms and empires. From this point the world will basically simulate something similar to what we see in something like Europa Universalis.
