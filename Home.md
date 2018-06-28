@@ -18,4 +18,4 @@ A tribal territory overlay of the World Simulator:
 
 # Similar projects
 
-If you are interested in procedurally generated world, then you should also look at [Dwarf Fortress](http://www.bay12games.com/dwarves/) and [UnReal World](http://www.unrealworld.fi). They are both free.
+If you are interested in procedurally generated worlds, then you should also look at [Dwarf Fortress](http://www.bay12games.com/dwarves/) and [UnReal World](http://www.unrealworld.fi). They are both free.
