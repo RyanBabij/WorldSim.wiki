@@ -70,3 +70,8 @@ Tileset support.
 
 ### Local Maps
 Ability to zoom into global tiles to see the local maps.
+
+## Other issues
+
+### Realism (tectonics, weather, ocean currents, etc)
+Maybe some of these features will be introduced later, but they will not be necessary for good gameplay.
