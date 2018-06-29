@@ -2,7 +2,8 @@
 
 # [[Code Documentation]]
 
-# [[Game Features]]
+# Game Features
 
-## [[Feature 1]]
-## [[Feature 2]]
+## [[World Generator]]
+## [[World Simulator]]
+## [[Biomes]]
