@@ -2,7 +2,7 @@ This is the WorldSim wiki. I will put some more in-depth information here, inclu
 
 Note: The project does not have a release yet, and also won't compile without some DLLs.
 
-For now, here's some screenshots.
+# Screenshots
 
 The World Generator:
 
@@ -19,6 +19,10 @@ A tribal territory overlay of the World Simulator:
 A zoomed-in view. You can see some tribe units:
 
 ![Screenshot of tribe units](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example04.png)
+
+My game supports tilesets, however it is very basic at the moment:
+
+![Screenshot of tribe units](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example05.png)
 
 # Similar projects
 
