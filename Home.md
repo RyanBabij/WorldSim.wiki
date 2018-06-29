@@ -22,11 +22,11 @@ A zoomed-in view. You can see some tribe units:
 
 My game supports tilesets, however it is very basic at the moment:
 
-![Screenshot of tribe units](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example05.png)
+![Screenshot of tileset](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example05.png)
 
-A bit hard to see, but here's an example of a local map. Each global tile has an associated local map:
+Every global tile has a local map of 3,000x3,000 tiles. Here we can see one of the local maps being rendered. It's a bit hard to see anything because we are zoomed out so far:
 
-
+![Screenshot of local map](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example06.png)
 
 # Similar projects
 
