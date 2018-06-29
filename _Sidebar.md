@@ -4,6 +4,6 @@
 
 # Game Features
 
-## [[World Generator]]
-## [[World Simulator]]
-## [[Biomes]]
+* [[World Generator]]
+* [[World Simulator]]
+* [[Biomes]]
