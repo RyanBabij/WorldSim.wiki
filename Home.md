@@ -26,7 +26,7 @@ My game supports tilesets, however it is very basic at the moment:
 
 A bit hard to see, but here's an example of a local map. Each global tile has an associated local map:
 
-![Screenshot of tribe units](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example06.png)
+
 
 # Similar projects
 
