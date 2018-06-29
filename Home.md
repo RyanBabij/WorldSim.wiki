@@ -16,6 +16,10 @@ A tribal territory overlay of the World Simulator:
 
 ![Screenshot of tribal territory overlay](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example03.png)
 
+A zoomed-in view. You can see some tribe units:
+
+![Screenshot of tribe units](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-06-26-Example04.png)
+
 # Similar projects
 
 If you are interested in procedurally generated worlds, then you should also look at [Dwarf Fortress](http://www.bay12games.com/dwarves/) and [UnReal World](http://www.unrealworld.fi). They are both free.
