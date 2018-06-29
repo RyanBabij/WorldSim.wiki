@@ -1,5 +1,8 @@
 # [[Home]]
 
-## test2
+# [[Code Documentation]]
 
-### Test 3
+# [[Game Features]]
+
+## [[Feature 1]]
+## [[Feature 2]]
