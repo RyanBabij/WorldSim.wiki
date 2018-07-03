@@ -82,3 +82,5 @@ The core algorithm is diamond-square. This is a variant of midpoint displacement
 To generate landmasses, a diamond-square fractal is created. A table of height values is created, then "sea-level" is calculated based on how much land the player wants on the map. This alone does not create a particularly nice map, as the edges of coastlines are much too rough. Therefore a smoothing/erosion algorithm is applied:
 
 ![Screenshot of WorldGen showing smoothing algorithm](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-03-Example07.png)
+
+Note that we don't use diamond-square to generate an actual heightmap. We use it only to create a definition of land/sea. Using the algorithm to generate both landmass and heightmap would be unrealistic, because landmasses don't necessarily slope upward based on how far inland they are. If you want a heightmap you should overlay a second diamond-square map in the same way that biomes are generated. This is another important aspect of writing a map generator: Overlay multiple fractals instead of just using a single one for everything.
