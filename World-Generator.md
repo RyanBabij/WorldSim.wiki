@@ -86,7 +86,9 @@ _Note that biomes are currently overlaid in an order depending on when their thr
 
 Note that we don't use diamond-square to generate an actual heightmap. We use it only to create a definition of land/sea. Using the algorithm to generate both landmass and heightmap would be unrealistic, because landmasses don't necessarily slope upward based on how far inland they are. If you want a heightmap you should overlay a second diamond-square map in the same way that biomes are generated. This is another important aspect of writing a map generator: Overlay multiple fractals instead of just using a single one for everything.
 
-The good thing about fractals is that you can use them to generate things on a large scale, such as landmasses, and also things on a small scale, like forests, caves, dungeons, etc. And of course the size of the fractal is limited only by memory size and CPU speed.
+The good thing about fractals is that you can use them to generate things on a large scale, such as landmasses, and also things on a small scale, like forests, caves, dungeons, etc. And of course the size of the fractal is limited only by memory size and CPU speed. For example, here's a 33*33 and 2049*2049 version of the previous map:
+
+![Screenshot of extra small and extra large map](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-03-Example08.png)
 
 ### Heightmaps
 Currently I'm not using actual heightmaps. Instead I am defining certain tiles as either "hilly" or "mountainous". This system is much easier for both the human and AI to understand.
