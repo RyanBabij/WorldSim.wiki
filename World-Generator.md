@@ -74,3 +74,9 @@ Maybe some of these features will be introduced later, but they will not be nece
 
 ### 3D
 Technically it is possible to create a 3D interface over the game, but I won't be doing this because I don't have time/skills for 3D modelling, animations, etc. The only thing I would be interested in is a 3D projection of the map onto a sphere, because this would resolve wrapping issues. But it would be very difficult to implement.
+
+## Algorithm
+
+The core algorithm is diamond-square. This is a variant of midpoint displacement which reduces some (but not all) artifacts. Diamond-square is not perfect, but I am quite happy with how it looks, so I'm planning to stick with it.
+
+To generate landmasses, a diamond-square fractal is created. A table of height values is created, then "sea-level" is calculated based on how much land the player wants on the map. This alone does not create a particularly nice map, as the edges of coastlines are much too rough. Therefore a smoothing/erosion algorithm is applied:
