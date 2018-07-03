@@ -80,3 +80,5 @@ Technically it is possible to create a 3D interface over the game, but I won't b
 The core algorithm is diamond-square. This is a variant of midpoint displacement which reduces some (but not all) artifacts. Diamond-square is not perfect, but I am quite happy with how it looks, so I'm planning to stick with it.
 
 To generate landmasses, a diamond-square fractal is created. A table of height values is created, then "sea-level" is calculated based on how much land the player wants on the map. This alone does not create a particularly nice map, as the edges of coastlines are much too rough. Therefore a smoothing/erosion algorithm is applied:
+
+![Screenshot of WorldGen showing smoothing algorithm](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-03-Example07.png)
