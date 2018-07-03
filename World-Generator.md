@@ -8,7 +8,7 @@ Using this scale, here's a quick reference for comparison:
 * 129 - Germany
 * 257 - Mongolia
 * 513 - Australia
-* 1025 - USA + Canada + Mexico + Greenland
+* 1025 - Europe + North Africa
 * 2049 - 20% of earth's surface area.
 * 4097 - 80% of earth's surface area.
 
