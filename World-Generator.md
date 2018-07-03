@@ -1,9 +1,9 @@
 Before playing, you must generate a world. The world generator primarily deals with creating landmasses, biomes, and also spawning starting tribes. There are currently several options to customise the world you create:
 
 ## World Size
-Currently world size is restricted to powers of 2 (+ 1) in order to work nicely with the fractal algorithms. I could modify it to work with non-powers of 2, but that is not a priority.
+Currently world size is restricted to powers of 2 (+ 1) in order to work nicely with the fractal algorithms. I could modify it to work with non-powers of 2, but that is not a priority. A single tile represents about 25km^2, that is, a square of 5kmx5km.
 
-A quick reference for comparison:
+Using this scale, here's a quick reference for comparison:
 
 * 129 - Germany
 * 257 - Mongolia
