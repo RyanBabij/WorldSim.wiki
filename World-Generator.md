@@ -85,3 +85,6 @@ To generate landmasses, a diamond-square fractal is created. A table of height v
 _Note that biomes are currently overlaid in an order depending on when their thread terminates. This will be fixed later._
 
 Note that we don't use diamond-square to generate an actual heightmap. We use it only to create a definition of land/sea. Using the algorithm to generate both landmass and heightmap would be unrealistic, because landmasses don't necessarily slope upward based on how far inland they are. If you want a heightmap you should overlay a second diamond-square map in the same way that biomes are generated. This is another important aspect of writing a map generator: Overlay multiple fractals instead of just using a single one for everything.
+
+### Heightmaps
+Currently I'm not using actual heightmaps. Instead I am defining certain tiles as either "hilly" or "mountainous". This system is much easier for both the human and AI to understand.
