@@ -7,3 +7,4 @@
 * [[World Generator]]
 * [[World Simulator]]
 * [[Biomes]]
+* [[Resources]]
