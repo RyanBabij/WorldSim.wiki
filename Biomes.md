@@ -9,6 +9,7 @@ Most units will lose a lot of attrition on desert tiles.
 Most units will suffer attrition on swamp tiles.
 
 # Forest
+Units will move slower through forests. Elven civs can be found in forests.
 
 # Jungle
 Most units will suffer attrition on jungle tiles.
@@ -20,7 +21,7 @@ Most units will suffer attrition on snow tiles.
 Units can navigate hilly terrain, but it is more difficult.
 
 # Mountainous
-Only a small number of units can travel over mountain biomes.
+Only a small number of units can travel over mountain biomes, therefore they can function as strategic chokepoints. Mountains can be mined for metals. Dwarven civs get a bonus to mining.
 
 # Urban
 Basically towns or cities will be considered urban biomes. This biome can be overlaid on other biomes.
