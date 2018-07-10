@@ -1,18 +1,20 @@
 # Grassland
+Fertile land. Has good agricultural output.
 
 # Plains
+Open land with only a small amount of vegetation. Has moderate agricultural output.
 
 # Desert
-Most units will lose a lot of attrition on desert tiles.
+Most units will suffer attrition on desert tiles.
 
 # Swamp
 Most units will suffer attrition on swamp tiles.
 
 # Forest
-Units will move slower through forests. Elven civs can be found in forests.
+Units will move slower through forests. Elven civs can be found around forests.
 
 # Jungle
-Most units will suffer attrition on jungle tiles.
+Most units will suffer attrition on jungle tiles. Elven civs can be found around jungles.
 
 # Snow
 Most units will suffer attrition on snow tiles.
