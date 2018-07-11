@@ -9,6 +9,10 @@ When the game has free CPU time, World will receive it first and pass it down to
 
 # Contains
 
+## Sub objects
+
+* [[Tribe.hpp]]
+
 World information:
 
 * aTopoMap
@@ -17,4 +21,3 @@ World information:
 
 Contains:
 
-[[Tribe.hpp]]
