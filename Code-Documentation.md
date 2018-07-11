@@ -3,10 +3,10 @@ Code documentation will go here.
 List of source files:
 
 [[Driver.cpp]]
-...Driver_GLHooks.hpp\
-...Driver_Init.hpp\
-...Driver_LoadTextures.hpp\
-...Driver_Settings.cpp\
+   Driver_GLHooks.hpp\
+   Driver_Init.hpp\
+   Driver_LoadTextures.hpp\
+   Driver_Settings.cpp\
          
 Character.cpp, Character.hpp\
 Civ.cpp, Civ.hpp\
