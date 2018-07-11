@@ -1,0 +1,1 @@
+A Tribe is a collection of Characters which have an allegiance to each other.
