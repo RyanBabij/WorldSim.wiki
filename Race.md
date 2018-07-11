@@ -1,0 +1,1 @@
+There are 3 races in the game: Humans, Dwarves and Elves. Each race has certain attributes which make them good at certain things.
