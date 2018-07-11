@@ -24,5 +24,6 @@
       * [[Army]]
       * [[Navy]]
    * [[Settlement]]
+   * [[Race]]
 * [[Biomes]]
 * [[Resources]]
