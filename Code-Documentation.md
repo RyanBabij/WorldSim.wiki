@@ -31,6 +31,7 @@ TileViewer.hpp\
 Tribe.cpp, Tribe.hpp\
 Tribe_Dwarven.cpp, Tribe_Dwarven.hpp\
 World.cpp, World.hpp\
+[[World.hpp]]
 WorldObject.cpp, WorldObject.hpp\
 WorldObjectGlobal.cpp, WorldObjectGlobal.hpp\
 WorldTile.cpp, WorldTile.hpp\
