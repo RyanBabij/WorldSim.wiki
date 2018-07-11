@@ -1,1 +1,1 @@
-A Tribe is a collection of Characters which have an allegiance to each other.
+A Tribe is a collection of nomadic Characters which have an allegiance to each other, typically in the form of family bonds.
