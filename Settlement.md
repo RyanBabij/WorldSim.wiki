@@ -1,0 +1,1 @@
+A Settlement is a place where a [[Civ]] has built a permanent (hopefully) place to live. Settlements are where industry, economy, and lots of other stuff ending in y can happen.
