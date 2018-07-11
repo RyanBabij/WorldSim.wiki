@@ -1,5 +1,7 @@
 This is the WorldSim wiki. I will put some more in-depth information here, including code documentation and also features.
 
+You can navigate using the sidebar on the right.
+
 # Screenshots
 
 The World Generator:
