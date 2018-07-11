@@ -1,0 +1,1 @@
+Creatures are non-race individuals which exist in the game world. They are not simulated as much as Characters, but the game will still keep track of them in a complex way.
