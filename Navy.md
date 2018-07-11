@@ -1,0 +1,1 @@
+An Navy is a type of [[Unit]]. It is a collection of [Characters](Character) joined together to project a [Civ's](Civ) power, typically in the form of water-based violence.
