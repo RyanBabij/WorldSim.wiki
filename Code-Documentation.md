@@ -7,7 +7,7 @@ Civ.cpp, Civ.hpp\
 CompileCount.hpp\
 Coordinate2D.hpp\
 Culture.hpp\
-Driver.cpp\
+[[Driver.cpp]]\
 Driver_GLHooks.hpp\
 Driver_Init.hpp\
 Driver_LoadTextures.hpp\
