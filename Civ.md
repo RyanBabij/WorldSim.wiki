@@ -1,0 +1,1 @@
+A Civ is short for Civilisation. A Civ is a collection of Characters who own at least one Settlement (in the form of a Town or City).
