@@ -21,5 +21,6 @@
    * [[Tribe]]
    * [[Civ]]
    * [[Unit]]
+   * [[Settlement]]
 * [[Biomes]]
 * [[Resources]]
