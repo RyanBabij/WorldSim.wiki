@@ -12,6 +12,7 @@
 * [[World Simulator]]
    * [[World]]
    * [[Character]]
+   * [[Creature]]
    * [[Tribe]]
    * [[Civ]]
    * [[Unit]]
