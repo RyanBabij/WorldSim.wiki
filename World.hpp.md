@@ -1,6 +1,8 @@
 World is a large class which contains almost all information about the game world and the entities that exist within it.
 
-Implements: LogicTickInterface, IdleTickInterface
+Implements:
+* LogicTickInterface
+* IdleTickInterface
 
 World information:
 
