@@ -1,1 +1,1 @@
-Responsible for critical initialisation (OpenGL) core dependencies, and main loop. Apart from this, there shouldn't be much else here.
+Responsible for critical initialisation (OpenGL) core dependencies, command line switches, and main loop. Apart from this, there shouldn't be much else here.
