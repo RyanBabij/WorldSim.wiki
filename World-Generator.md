@@ -39,7 +39,7 @@ Tribes are nomadic groups of people. They wander the map as units until certain 
 The game will have 3 races. The Dwarves will mostly live in mountains and will be experts at metalworking and mining.
 
 ## Human Tribes
-Humans live in Towns and Cities. They are good at warfare.
+Humans live in Towns and Cities. They are good at warfare and agriculture.
 
 ## Elven Tribes
 The Elves will generally not be sedentary, and will generally live in forest and jungle biomes. They will be good at magic and being aesthetic.
