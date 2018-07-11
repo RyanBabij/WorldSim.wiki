@@ -35,4 +35,4 @@ Rivers run between tile boundaries. This is because it is important to know whic
 A special river tile. This is a section of river which can be crossed more easily by units.
 
 # Good/Neutral/Evil
-A good biome has mostly peaceful creatures. Neutral biomes will have a mix of hostile and peaceful creatures. Evil biomes are full of powerful and evil creatures.
+Every biome has one of these attributes. A good biome has mostly peaceful creatures. Neutral biomes will have a mix of hostile and peaceful creatures. Evil biomes are full of powerful and evil creatures.
