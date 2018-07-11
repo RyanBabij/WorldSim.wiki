@@ -7,6 +7,8 @@ Whenever game logic must advance, World receives the call first. It passes down 
 ## IdleTickInterface
 When the game has free CPU time, World will receive it first and pass it down to contained objects. The intention will be to allow non-critical algorithms a chance to execute when the player is idle.
 
+# Contains
+
 World information:
 
 * aTopoMap
