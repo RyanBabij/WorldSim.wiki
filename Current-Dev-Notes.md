@@ -1,3 +1,5 @@
+The current focus is to get resources placed down on the map, and to program some basic AI to make use of them. Additionally I will also make Tribes put down some artifacts.
+
 # Hardcoded biomes
 
 Currently I'm working on Biome handling. I was initially going to have them dynamic, that is, the user may specify their own biomes. I am not sure if this is going to be a practical approach. It will complicate the gameplay and development too much. Therefore I've decided to go with hardcoded biomes. Biome settings can still be tweaked of course. So if you want to make a desert planet for some strange reason then you could do that.
