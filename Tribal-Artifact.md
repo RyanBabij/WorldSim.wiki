@@ -5,3 +5,5 @@ Tribes will sometimes create artifacts as they wander around the world. Some of 
 Types of artifacts:
 
 * Campsite
+* Tools and weapons
+* Remains
