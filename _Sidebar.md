@@ -10,6 +10,9 @@
 * [[Driver.cpp]]
 * [[World.hpp]]
 * [[Tribe.hpp]]
+   * [[Tribe_Human.hpp]]
+   * [[Tribe_Dwarven.hpp]]
+   * [[Tribe_Elven.hpp]]
 
 # Game Features
 
@@ -19,9 +22,9 @@
    * [[Character]]
    * [[Creature]]
    * [[Tribe]]
-      * [[Tribe_Human.hpp]]
-      * [[Tribe_Dwarven.hpp]]
-      * [[Tribe_Elven.hpp]]
+      * [[Human Tribe]]
+      * [[Dwarven Tribe]]
+      * [[Elven Tribe]]
    * [[Civ]]
    * [[Unit]]
       * [[Army]]
