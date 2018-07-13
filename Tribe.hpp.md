@@ -8,6 +8,9 @@ Tribes are objects which are spawned when the world is created.
 # Contains
 
 * Name - The name of the tribe.
+* A unique colour to identify it.
+* A race enum (DWARVEN/HUMAN/ELVEN).
+* A pointer to the World.
 
 # Virtual functions
 
