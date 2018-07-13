@@ -7,6 +7,8 @@ Tribes are objects which are spawned when the world is created.
 
 # Contains
 
+* Name - The name of the tribe.
+
 # Virtual functions
 
 ## Wander
