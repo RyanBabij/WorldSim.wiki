@@ -5,3 +5,9 @@ Currently I'm working on Biome handling. I was initially going to have them dyna
 # Resources
 
 Each tile can have resources. For now I'm working on getting Metal into the game. For now there's just going to be a generic Metal resource, and it will be located in mountains. Once I have that implemented, I will want to make the Dwarves mine it and hopefully do something useful with it.
+
+Dwarven civs will accumulate resources based on their mining. For now there will be nothing but a number displayed.
+
+# Artifacts
+
+Human Tribes will sometimes drop an artifact on the World. For now this is just a test of the artifact system.
