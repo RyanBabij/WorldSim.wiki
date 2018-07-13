@@ -68,7 +68,7 @@ Better control over biome generation.
 It's all programmer art right now. In the future I would like to tighten up the graphics but first I will work on the game mechanics.
 
 ### Local Maps
-Ability to zoom into global tiles to see the local maps.
+Ability to zoom into global tiles to see the local maps. You can do that now by right-clicking on a tile but it is very lame and boring.
 
 ## Other issues
 
