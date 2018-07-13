@@ -3,7 +3,7 @@ Tribes are objects which are spawned when the world is created.
 # Implements
 
 * [[WorldObjectGlobal.hpp]]
-   * Must have an x,y coordinate.
+   * Must have an x,y coordinate on the world map.
    * Must return a texture to display.
 * [[TableInterface.hpp]]
    * Must return strings in response to queries.
