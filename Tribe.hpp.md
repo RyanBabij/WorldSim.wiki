@@ -1,4 +1,4 @@
-Tribes are objects which are spawned when the world is created.
+[Tribes](Tribe) are objects which are spawned when the world is created.
 
 # Implements
 
