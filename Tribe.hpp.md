@@ -7,8 +7,13 @@ Tribes are objects which are spawned when the world is created.
 
 # Contains
 
+# Virtual functions
 
-Tribe is an abstract class which is broken into specialisations:
-* [[Tribe_Human]]
-* [[Tribe_Dwarven]]
-* [[Tribe_Elven]]
+## Wander
+A function called when the Tribe has no other useful action to perform. The Tribe will move to another tile.
+
+# Child classes
+
+* [[Tribe_Human.hpp]]
+* [[Tribe_Dwarven.hpp]]
+* [[Tribe_Elven.hpp]]
