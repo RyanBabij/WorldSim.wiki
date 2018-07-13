@@ -1,0 +1,1 @@
+You can use any of the code for your own projects. However you can't just take the whole thing and claim it for yourself 😠😠😠. Also the textures included may have their own licenses, so you probably shouldn't copy those.
