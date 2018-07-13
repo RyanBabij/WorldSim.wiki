@@ -8,13 +8,25 @@ Tribes are objects which are spawned when the world is created.
 * [[TableInterface.hpp]]
    * Must return strings in response to queries.
 
-# Contains
+# Variables
 
 * Name - The name of the tribe.
 * A unique colour to identify it.
 * A race enum (DWARVEN/HUMAN/ELVEN).
 * A pointer to the World.
 * A list of all tile coordinates claimed by the tribe.
+
+# Functions
+
+## Init
+Handles initialisation beyond constructor.
+
+## Spawn
+Handles placement in the World.
+
+## IncrementTicks
+
+Will simulate the tribe for the given number of ticks.
 
 # Virtual functions
 
