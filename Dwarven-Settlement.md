@@ -1,1 +1,3 @@
 Dwarves generally build settlements inside mountains so that they may easily mine the resources found within them. These settlements are typically referred to as Fortresses, because they are very well defended. Inside the fortresses can be found basic living accomodations and huge mining complexes. The Dwarves spend most of their time mining valuable metals for consumption and trade.
+
+Dwarven Settlements are generally confined to mountains.
