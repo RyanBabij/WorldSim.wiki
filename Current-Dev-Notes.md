@@ -15,3 +15,7 @@ Dwarven civs will accumulate resources based on their mining. For now there will
 Human Tribes will sometimes drop an artifact on the World. Right now I am making them drop gems, because I thought the sprite looked cool. The artifacts will sometimes need information linking them back to the person/tribe/culture that created them. This is cool because when a player discovers an arrowhead on the ground, they might not actually just see an arrowhead, but it might be an ancient dwarven arrowhead dating back to the year X. I dunno I think it will be cool.
 
 Anways the next step is to work on this linking feature. I will make it so you can click on the gems and maybe it'll make up something about them, and it'll also tell you who made them (for now it'll just pick a random person from the tribe).
+
+# GUI
+
+We need even more menus. There's a list of Tribes and a list of Civs. Tribe details menu goes to a list of Characters in that tribe. Civ details menu must go to a list of settlements owned by that Civ, and then of course each settlement gets its own menu. It feels a bit redundant having both a Tribe and Civ menu, so I might merge them in the future. For now I think I'll keep the menus all spread out.
