@@ -1,2 +1,2 @@
-! Modern interface
+# Modern interface
 It amazes me how many good DF-like games end up becoming constrained by their interfaces. You're given a fixed window size, and everything is keyboard-driven. Sure it's good enough to get the job done, but performing some tasks can become tedious. I decided that while my game isn't about amazing graphics, it will definitely have a modern interface. The interface is designed to be fast, responsive and adaptable.
