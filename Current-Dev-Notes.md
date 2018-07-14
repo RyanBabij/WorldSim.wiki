@@ -19,3 +19,13 @@ Anways the next step is to work on this linking feature. I will make it so you c
 # GUI
 
 We need even more menus. There's a list of Tribes and a list of Civs. Tribe details menu goes to a list of Characters in that tribe. Civ details menu must go to a list of settlements owned by that Civ, and then of course each settlement gets its own menu. It feels a bit redundant having both a Tribe and Civ menu, so I might merge them in the future. For now I think I'll keep the menus all spread out.
+
+# Tribe and City expansion
+
+I'm getting close to reaching a major milestone. I think the main thing we need from this point is to let the civs expand and fill up the map. Right now a single tribe becomes a single civ and then becomes a single settlement. I need to make it so that a tribe can split into smaller tribes, and a civ can found multiple settlements.
+
+Making tribes split shouldn't be too hard. I can just decide the conditions and then make the Tribe object make a copy with a subset of the population.
+
+Making civs expand will be a bit more complicated. There will need to be code to decide where to put a new settlements. Also later on there will be a lot of factors like exploration and conflict which will also determine where new settlements go.
+
+Another important feature will be interaction between Tribes. Mostly in the form of interbreeding and conflict. The issue is deciding what conditions will cause Tribes to have conflict.
