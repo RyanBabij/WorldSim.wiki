@@ -44,4 +44,4 @@ Currently bloodlines stay strictly within the tribe. Obviously this is not reali
 Tribes will sometimes violently compete for resources. Initially it'll probably take the form of a bunch of dice rolls. Later on it will maybe be expanded a bit.
 
 ## Tribe Wandering
-New algorithm idea: Tribes should wander beyond their own territory, but only by 1 tile. This will prevent them from getting lost and won't require complex pathfinding. It will also create opportunities for conflict which will be tied to the amount of territory available.
+New algorithm idea: Tribes should wander beyond their own territory, but only by 1 tile. This will prevent them from getting lost and won't require complex pathfinding. It will also create opportunities for conflict which will be tied to the amount of territory available. Tribes with a small amount of territory will wander outside more often. Tribes with a large amount of territory will have little need for conflict.
