@@ -22,6 +22,8 @@ Anways the next step is to work on this linking feature. I will make it so you c
 
 We need even more menus. There's a list of Tribes and a list of Civs. Tribe details menu goes to a list of Characters in that tribe. Civ details menu must go to a list of settlements owned by that Civ, and then of course each settlement gets its own menu. It feels a bit redundant having both a Tribe and Civ menu, so I might merge them in the future. For now I think I'll keep the menus all spread out.
 
+There also needs to be a a part of the HUD which will show info about the tile/unit you clicked on. Minimap will also be necessary.
+
 # Tribe and City expansion
 
 I'm getting close to reaching a major milestone. I think the main thing we need from this point is to let the civs expand and fill up the map. Right now a single tribe becomes a single civ and then becomes a single settlement. I need to make it so that a tribe can split into smaller tribes, and a civ can found multiple settlements.
