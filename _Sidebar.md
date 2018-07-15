@@ -42,6 +42,7 @@
 # Dev Notes
 
 * [[Current Dev Notes]]
+* [[Dev log]]
 
 # External stuff
 
