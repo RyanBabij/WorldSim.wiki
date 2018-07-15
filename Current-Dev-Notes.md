@@ -31,3 +31,6 @@ Making civs expand will be a bit more complicated. There will need to be code to
 Another important feature will be interaction between Tribes. Mostly in the form of interbreeding and conflict. The issue is deciding what conditions will cause Tribes to have conflict.
 
 Once all of this is in place, things might start to get interesting. I will be able to add in stuff like stats, histories and bios for characters. It should be possible to mark a particular character and then see how their life goes, that sort of thing. They will have various events occur in their life, and these events will impact their future, as well as the future of their tribe.
+
+## Tribal splitting
+After thinking about the races a bit, it would make sense that Humans tend to fragment more than the other races. Therefore I'll implement this feature for Human tribes first.
