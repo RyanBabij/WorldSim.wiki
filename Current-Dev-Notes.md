@@ -1,5 +1,7 @@
 The current focus is to get resources placed down on the map, and to program some basic AI to make use of them. Additionally I will also make Tribes put down some artifacts.
 
+Once these features are implemented, I think I will consider that a milestone.
+
 # Hardcoded biomes
 
 Currently I'm working on Biome handling. I was initially going to have them dynamic, that is, the user may specify their own biomes. I am not sure if this is going to be a practical approach. It will complicate the gameplay and development too much. Therefore I've decided to go with hardcoded biomes. Biome settings can still be tweaked of course. So if you want to make a desert planet for some strange reason then you could do that.
@@ -34,3 +36,9 @@ Once all of this is in place, things might start to get interesting. I will be a
 
 ## Tribal splitting
 After thinking about the races a bit, it would make sense that Humans tend to fragment more than the other races. Therefore I'll implement this feature for Human tribes first.
+
+## Tribal interbreeding
+Currently bloodlines stay strictly within the tribe. Obviously this is not realistic. Interbreeding could be implemented in a very basic manner simply by having random Characters shift to their nearest neighbour. This could be expanded upon later.
+
+## Tribal conflict
+Tribes will sometimes violently compete for resources. Initially it'll probably take the form of a bunch of dice rolls. Later on it will maybe be expanded a bit.
