@@ -29,7 +29,7 @@ Only a small number of units can travel over mountain biomes, therefore they can
 Basically towns or cities will be considered urban biomes. This biome can be overlaid on other biomes.
 
 # River
-Rivers run between tile boundaries. This is because it is important to know which side of a river an army or fortification is on.
+I'm still deciding if a river should be its own tile, or should be on the border between tiles.
 
 # Ford
 A special river tile. This is a section of river which can be crossed more easily by units.
@@ -49,3 +49,4 @@ Every biome has one of these attributes. A good biome has mostly peaceful creatu
 | Hilly         | 2             |
 | Mountain      | 1             |
 | Urban         | 1             |
+| River         | 2             |
