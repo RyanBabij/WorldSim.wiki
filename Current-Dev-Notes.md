@@ -47,3 +47,6 @@ Tribes will sometimes violently compete for resources. Initially it'll probably 
 
 ## Tribe Wandering
 New algorithm idea: Tribes should wander beyond their own territory, but only by 1 tile. This will prevent them from getting lost and won't require complex pathfinding. It will also create opportunities for conflict which will be tied to the amount of territory available. Tribes with a small amount of territory will wander outside more often. Tribes with a large amount of territory will have little need for conflict.
+
+# Food algorithms
+A tribe that owns fertile lands should be able to support a higher population than a tribe that lives in the desert. Therefore each tile will have a food value. One question to ask is whether hunting/gathering and agriculture should be separate values.
