@@ -36,3 +36,16 @@ A special river tile. This is a section of river which can be crossed more easil
 
 # Good/Neutral/Evil
 Every biome has one of these attributes. A good biome has mostly peaceful creatures. Neutral biomes will have a mix of hostile and peaceful creatures. Evil biomes are full of powerful and evil creatures.
+
+| Biome         | Food          |
+| ------------- | ------------- |
+| Grassland     | 4             |
+| Plains        | 2             |
+| Swamp         | 2             |
+| Forest        | 2             |
+| Jungle        | 2             |
+| Desert        | 1             |
+| Snow          | 1             |
+| Hilly         | 2             |
+| Mountain      | 1             |
+| Urban         | 1             |
