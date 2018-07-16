@@ -34,6 +34,9 @@ I'm still deciding if a river should be its own tile, or should be on the border
 # Ford
 A special river tile. This is a section of river which can be crossed more easily by units.
 
+# Ocean
+Naval units may go across ocean tiles.
+
 # Good/Neutral/Evil
 Every biome has one of these attributes. A good biome has mostly peaceful creatures. Neutral biomes will have a mix of hostile and peaceful creatures. Evil biomes are full of powerful and evil creatures.
 
@@ -50,3 +53,4 @@ Every biome has one of these attributes. A good biome has mostly peaceful creatu
 | Mountain      | 1             |
 | Urban         | 1             |
 | River         | 2             |
+| Ocean         | 2             |
