@@ -1,3 +1,9 @@
 Random development screenshots
 
+The tileset doesn't look so bad if you zoom out really far and squint your eyes:
+![Tileset zoomed out](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-17-SpicyTilesetc.png)
+
+A view of tribal territory, and also sites where battles took place:
+![Tribal territory and battle sites](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-16-TribalConflict.png)
+
 ![WorldObject testing](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-13-HMMc.png)
