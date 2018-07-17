@@ -66,3 +66,6 @@ List of some events to track:
 * Birth (date, location, parents)
 * Death (cause of death, location, date)
 * Battle (location, characters involved, tribes involved)
+
+# Gender and sex
+Now that I've implemented the ability for men to kill each other, we are running into an issue of gender imbalance. There are two directions we can go with this. We can go for the historical approach, which is to make combat male-dominated, and balance the gender imbalance with polygamy. Or we can make it so that both men and women engage in combat. HMM.
