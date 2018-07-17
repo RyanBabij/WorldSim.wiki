@@ -45,6 +45,8 @@ Currently bloodlines stay strictly within the tribe. Obviously this is not reali
 ## Tribal conflict
 Tribes will sometimes violently compete for resources. Initially it'll probably take the form of a bunch of dice rolls. Later on it will maybe be expanded a bit.
 
+So how much tribal conflict should there be? Well that varies depending on a lot of conditions. Some tribes are peaceful. Other tribes kill outsiders on sight. For my game, conflict is mostly proportional to availability of resources. Tribes which have what they need will be peaceful. Tribes that are suffering starvation will be more aggressive.
+
 ## Tribe Wandering
 New algorithm idea: Tribes should wander beyond their own territory, but only by 1 tile. This will prevent them from getting lost and won't require complex pathfinding. It will also create opportunities for conflict which will be tied to the amount of territory available. Tribes with a small amount of territory will wander outside more often. Tribes with a large amount of territory will have little need for conflict.
 
