@@ -58,3 +58,6 @@ When the Tribe is unable to obtain enough food, it will enter starvation. Tribes
 
 # Dead Tribes
 I had to remove some code which deleted dead tribes. It made me think that perhaps tiles where a tribe died could become a kind of evil or haunted tile.
+
+# Event tracking
+To start I will stick with a list of enums to track particular events. In the future I might create an event object, and events could be created, linked and pruned. Considering the game tracks upwards of a million characters, it may become necessary to do this early on to get around memory limitations.
