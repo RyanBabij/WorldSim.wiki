@@ -69,3 +69,6 @@ List of some events to track:
 
 # Gender and sex
 Now that I've implemented the ability for men to kill each other, we are running into an issue of gender imbalance. There are two directions we can go with this. We can go for the historical approach, which is to make combat male-dominated, and balance the gender imbalance with polygamy. Or we can make it so that both men and women engage in combat. Or we could just make it so that widows will stay single for the rest of their lives... Or perhaps avoid polygamy but allow remarriage. HMM.
+
+# Age
+Obviously children should have less strength than adults. There are two potential approaches. I can have age as a modifier, or I can increment stats slowly over time. The first one will be simpler, but the second would be kinda interesting.
