@@ -49,6 +49,8 @@ So how much tribal conflict should there be? Well that varies depending on a lot
 
 There seems to be an issue with Tribes getting annihilated too easily. What should happen is that smaller tribes should be more careful about wandering into enemy territory. I think I'll also modify the annihilation algorithm.
 
+I changed the code so that outnumbered tribes don't automatically get annihilated. I also made small tribes more cautious. However they are still getting annihilated too much. I think I can fix this by expanding combat a bit to involve hitpoints and wounding. Attacker will then only attack when they have people who aren't wounded. This should decrease the frequency and intensity of the fighting.
+
 ## Tribe Wandering
 New algorithm idea: Tribes should wander beyond their own territory, but only by 1 tile. This will prevent them from getting lost and won't require complex pathfinding. It will also create opportunities for conflict which will be tied to the amount of territory available. Tribes with a small amount of territory will wander outside more often. Tribes with a large amount of territory will have little need for conflict.
 
