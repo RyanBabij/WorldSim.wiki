@@ -51,6 +51,8 @@ There seems to be an issue with Tribes getting annihilated too easily. What shou
 
 I changed the code so that outnumbered tribes don't automatically get annihilated. I also made small tribes more cautious. However they are still getting annihilated too much. I think I can fix this by expanding combat a bit to involve hitpoints and wounding. Attacker will then only attack when they have people who aren't wounded. This should decrease the frequency and intensity of the fighting.
 
+Okay I put in some rolls to reduce chances of combat occurring. It seems to have made things better. Now I will just expand the fighting algorithm a bit and it should be okay. I will also need to add interbreeding because all of the bloodlines keep exterminating each other.
+
 ## Tribe Wandering
 New algorithm idea: Tribes should wander beyond their own territory, but only by 1 tile. This will prevent them from getting lost and won't require complex pathfinding. It will also create opportunities for conflict which will be tied to the amount of territory available. Tribes with a small amount of territory will wander outside more often. Tribes with a large amount of territory will have little need for conflict.
 
