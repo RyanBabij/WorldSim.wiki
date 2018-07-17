@@ -60,4 +60,9 @@ When the Tribe is unable to obtain enough food, it will enter starvation. Tribes
 I had to remove some code which deleted dead tribes. It made me think that perhaps tiles where a tribe died could become a kind of evil or haunted tile.
 
 # Event tracking
-To start I will stick with a list of enums to track particular events. In the future I might create an event object, and events could be created, linked and pruned. Considering the game tracks upwards of a million characters, it may become necessary to do this early on to get around memory limitations.
+To start I will stick with a list of enums to track particular events. In the future I might create an event object, and events could be created, linked and pruned. Considering the game tracks upwards of a million characters, it may become necessary to do this early on to get around memory limitations. We might be looking at upwards of 1KB of data per character object, so with a population of 1 million that can end up being 1GB of RAM just for characters. Therefore in the future it may be necessary to make use of file swapping (although the OS may be able to do this automatically).
+
+List of some events to track:
+* Birth (date, location, parents)
+* Death (cause of death, location, date)
+* Battle (location, characters involved, tribes involved)
