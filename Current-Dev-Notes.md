@@ -51,5 +51,8 @@ New algorithm idea: Tribes should wander beyond their own territory, but only by
 # Food algorithms
 A tribe that owns fertile lands should be able to support a higher population than a tribe that lives in the desert. Therefore each tile will have a food value. One question to ask is whether hunting/gathering and agriculture should be separate values.
 
+## Starvation
+When the Tribe is unable to obtain enough food, it will enter starvation. Tribes will not immediately die from starvation, and it is a common occurrence in some places. After a tribe has endured starvation for a certain amount of time, characters will begin to die off. The weakest characters will die first. This process will continue until there is enough food, or the tribe is annihilated.
+
 # Dead Tribes
 I had to remove some code which deleted dead tribes. It made me think that perhaps tiles where a tribe died could become a kind of evil or haunted tile.
