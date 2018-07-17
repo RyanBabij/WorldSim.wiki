@@ -6,4 +6,5 @@ The tileset doesn't look so bad if you zoom out really far and squint your eyes:
 A view of tribal territory, and also sites where battles took place:
 ![Tribal territory and battle sites](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-16-TribalConflict.png)
 
+HMM
 ![WorldObject testing](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-13-HMMc.png)
