@@ -47,6 +47,8 @@ Tribes will sometimes violently compete for resources. Initially it'll probably 
 
 So how much tribal conflict should there be? Well that varies depending on a lot of conditions. Some tribes are peaceful. Other tribes kill outsiders on sight. The real-world stats are around 5% violent deaths in peaceful tribes, and 60% violent deaths in aggressive tribes. For my game, conflict is mostly proportional to availability of resources. Tribes which have what they need will be peaceful. Tribes that are suffering starvation will be more aggressive.
 
+There seems to be an issue with Tribes getting annihilated too easily. What should happen is that smaller tribes should be more careful about wandering into enemy territory. I think I'll also modify the annihilation algorithm.
+
 ## Tribe Wandering
 New algorithm idea: Tribes should wander beyond their own territory, but only by 1 tile. This will prevent them from getting lost and won't require complex pathfinding. It will also create opportunities for conflict which will be tied to the amount of territory available. Tribes with a small amount of territory will wander outside more often. Tribes with a large amount of territory will have little need for conflict.
 
