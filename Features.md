@@ -3,3 +3,6 @@ It amazes me how many good DF-like games end up becoming constrained by their in
 
 # Internal economy
 I have played a lot of the Partician and Guild series', and enjoyed them a lot. One thing I didn't like was how products would generally pop into existence from nothing. There certainly was a bit of supply-and-demand, but not enough to make me feel like my actions were impacting the world. I am planning to implement a more realistic internal economy, not necessarily 100% closed, but hopefully something more dynamic and interesting. This won't just apply to trade goods, but also the jobs system.
+
+# Open sauce
+A delicious condiment which anyone can prepare.
