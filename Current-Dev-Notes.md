@@ -92,4 +92,4 @@ Global map is the map you see when you generate a world. Each tile on the global
 
 # 0.0.021 Release
 
-Wow 21 is a big number. Anyway I am thinking about the next logical thing to work on from here. There's a lot to do but it's kinda lame that the Dwarves do mining basically by just having a number increment every month. This looks like a good opportunity to get some action happening on the local map. So I will write algorithms to put precious metals and whatnot on mountain maps, and the Dwarves will go nuts and mine those bad boys.
+Wow 21 is a big number. Anyway I am thinking about the next logical thing to work on from here. There's a lot to do but it's kinda lame that the Dwarves do mining basically by just having a number increment every month. This looks like a good opportunity to get some action happening on the local map. So I will write algorithms to put precious metals and whatnot on mountain maps, and the Dwarves will go nuts and mine those bad boys. Oh the maps will be 2D tho. I mean cmon there's like 2 million local maps, how am I gonna store z-levels lol.
