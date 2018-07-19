@@ -85,8 +85,11 @@ Kind of a difficult topic. Given names are simple enough. Most cultures name the
 One idea is that champions will be able to take on a new last name, as a kind of indication that people who come after this guy will emphasise their connection with this person. We might be able to append a suffix or prefix to indicate this, so the user can easily see this. For example the ić in Babić means "child of". This is a common thing. For example the name Ivanov means "son of Ivan", and of course we have names like Stephenson, which is obvious enough. So maybe I can create some basic rules for prefixes and suffixes, and use them to create meaningful family names.
 
 # Megabeasts aka DRAGONS
-Might put this in now. I dunno.
+Might put this in now. I dunno. Dragons will spawn in and walk around randomly, and if they land on a tribe or settlement, it will get hot and spicy.
 
 # Local map and global map
+Global map is the map you see when you generate a world. Each tile on the global map will get its own "local map". So in theory, when there's a battle on the global map, you should be able to zoom into the local map and see people stabbing each other. That's the plan anyway.
 
 # 0.0.021 Release
+
+Wow 21 is a big number. Anyway I am thinking about the next logical thing to work on from here. There's a lot to do but it's kinda lame that the Dwarves do mining basically by just having a number increment every month. This looks like a good opportunity to get some action happening on the local map. So I will write algorithms to put precious metals and whatnot on mountain maps, and the Dwarves will go nuts and mine those bad boys.
