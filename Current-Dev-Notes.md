@@ -87,4 +87,6 @@ One idea is that champions will be able to take on a new last name, as a kind of
 # Megabeasts aka DRAGONS
 Might put this in now. I dunno.
 
+# Local map and global map
+
 # 0.0.021 Release
