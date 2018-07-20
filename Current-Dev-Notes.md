@@ -90,6 +90,16 @@ Might put this in now. I dunno. Dragons will spawn in and walk around randomly, 
 # Local map and global map
 Global map is the map you see when you generate a world. Each tile on the global map will get its own "local map". So in theory, when there's a battle on the global map, you should be able to zoom into the local map and see people stabbing each other. That's the plan anyway.
 
+The maps are supposed to be 5km^2, with a single local tile representing about 1.6m. Therefore a local map should be about 3,000 tiles across. However this may end up being excessive, so I'll need to do testing to decide on a reasonable scale.
+
+Currently local maps are bland and boring. Just an open field of grass. I am hoping to create local maps that feel interesting to explore. There might be caves, small forests, wild animals, ruins, etc. However this will take a lot of work.
+
+Settlements will also be on the local map. To start off with they will probably be highly structured and hardcoded. Writing code to dynamically expand a city is not simple. However the long-term plan is to create settlements that the player will want to visit.
+
+## Cell boundaries
+
+A big issue is how to handle movement between one cell and another. The plan is to have this happen seamlessly. This will likely require that adjacent cells will also be loaded into memory. This means a total of 9 cells will need to be in memory. Considering a single cell could have as much as 9 million tiles, it might be difficult to implement. However it will likely be necessary.
+
 # 0.0.021 Release
 
 Wow 21 is a big number. Anyway I am thinking about the next logical thing to work on from here. There's a lot to do but it's kinda lame that the Dwarves do mining basically by just having a number increment every month. This looks like a good opportunity to get some action happening on the local map. So I will write algorithms to put precious metals and whatnot on mountain maps, and the Dwarves will go nuts and mine those bad boys. Oh the maps will be 2D tho. I mean cmon there's like 2 million local maps, how am I gonna store z-levels lol.
