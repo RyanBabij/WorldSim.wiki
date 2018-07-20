@@ -121,3 +121,5 @@ Wow 21 is a big number. Anyway I am thinking about the next logical thing to wor
 # Loading and saving
 
 I'm working on very basic loading and saving. For now just being able to load/save a generated world. This should be easy enough because it will be mostly just terrain values. Later on it will get a bit confusing when I need to save links between objects. I can do this by using ID values... But I'll need to write code to convert between pointers and IDs. It shouldn't be too crazy hard but it'll take some work.
+
+Local tiles all get their own savefile. This is probably the best way, because I won't need to be scanning through one huge file.
