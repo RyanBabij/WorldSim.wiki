@@ -96,9 +96,10 @@ Currently local maps are bland and boring. Just an open field of grass. I am hop
 
 Settlements will also be on the local map. To start off with they will probably be highly structured and hardcoded. Writing code to dynamically expand a city is not simple. However the long-term plan is to create settlements that the player will want to visit.
 
-## Cell boundaries
+## Local map boundaries
+The world map is broken up into smaller pieces which I call local maps. There are various conventions when it comes to this practice. For example in Minecraft the world is broken into chunks, and in Elder Scrolls game they have cells. In my work I usually refer to them as "maps" because they are a lot larger.
 
-A big issue is how to handle movement between one cell and another. The plan is to have this happen seamlessly. This will likely require that adjacent cells will also be loaded into memory. This means a total of 9 cells will need to be in memory. Considering a single cell could have as much as 9 million tiles, it might be difficult to implement. However it will likely be necessary.
+A big issue is how to handle movement between one map and another. The plan is to have this happen seamlessly. This will likely require that adjacent map will also be loaded into memory. This means a total of 9 map will need to be in memory. Considering a single map could have as much as 9 million tiles, it might be difficult to implement. However it will likely be necessary.
 
 # 0.0.021 Release
 
