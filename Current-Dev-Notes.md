@@ -99,7 +99,13 @@ Settlements will also be on the local map. To start off with they will probably 
 ## Local map boundaries
 The world map is broken up into smaller pieces which I call local maps. There are various conventions when it comes to this practice. For example in Minecraft the world is broken into chunks, and in Elder Scrolls game they have cells. In my work I usually refer to them as "maps" because they are a lot larger.
 
-A big issue is how to handle movement between one map and another. The plan is to have this happen seamlessly. This will likely require that adjacent map will also be loaded into memory. This means a total of 9 map will need to be in memory. Considering a single map could have as much as 9 million tiles, it might be difficult to implement. However it will likely be necessary.
+A big issue is how to handle movement between one map and another. The plan is to have this happen seamlessly. This will likely require that adjacent maps will also be loaded into memory. This means a total of 9 map will need to be in memory. Considering a single map could have as much as 9 million tiles, it might be difficult to implement. However it will likely be necessary. One possibility is to only load an adjacent map if the player is near it. This will reduce the maximum total to 4.
+
+When it comes to handling game logic, things might be a bit complicated, especially if there is more going on in the world than the CPU can keep up with. I have a few potential solutions to this. Firstly, my game is designed so that work may be performed between player moves. A thread will be able to constantly work on updating the world even while the player is doing something like going through a menu. Even so, there could be potentially millions of maps to update.
+
+Secondly there should be a system to allow maps to abstract longer time periods. The map the player is in will be simulated most likely without any abstraction. Everything will be calculated as though the player is watching. However in distant maps, entire days may be calculated in one pass. This will probably lead to a loss in detail, but I will try to avoid it being noticeable.
+
+One more critical part of the plan is to allow maps to fall behind in their logic ticks. When the player makes 10 moves in quick succession, it isn't possible to make 10 full loops through the millions of maps in the world. Therefore maps are allowed to build up a backlog which can be processed later. As the backlog falls behind, abstraction can increase. As the backlog catches up, abstraction can decrease. The interesting side-effect is that a player with a more powerful CPU will be able to more accurately simulate their world. Whether they will notice this is uncertain.
 
 # 0.0.021 Release
 
