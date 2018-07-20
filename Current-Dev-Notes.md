@@ -107,6 +107,12 @@ Secondly there should be a system to allow maps to abstract longer time periods.
 
 One more critical part of the plan is to allow maps to fall behind in their logic ticks. When the player makes 10 moves in quick succession, it isn't possible to make 10 full loops through the millions of maps in the world. Therefore maps are allowed to build up a backlog which can be processed later. As the backlog falls behind, abstraction can increase. As the backlog catches up, abstraction can decrease. The interesting side-effect is that a player with a more powerful CPU will be able to more accurately simulate their world. Whether they will notice this is uncertain.
 
+## Map layers
+
+There is one more aspect to the whole map thing, and that is layers. There are situations where a player will want to explore a cave, or dig a tunnel, or maybe even dive underwater. These activities can't take place on the local map because only the surface is simulated. Simulating multiple z-levels will complicate things like pathfinding and AI too much. Not only that, but rendering 3D space on a 2D projection is pretty sketchy... I don't know of any good system for doing this. However by creating a second map, we will be able to provide these abilities.
+
+This second layer will basically represent a potential second z-level, providing an extra dimension of gameplay without requiring simulation of a bunch of z-levels. Caves, tunnels, dungeons, and also the seabed will be represented on this single level. In some cases we might even be able to simulate multi-level buildings with this.
+
 # 0.0.021 Release
 
 Wow 21 is a big number. Anyway I am thinking about the next logical thing to work on from here. There's a lot to do but it's kinda lame that the Dwarves do mining basically by just having a number increment every month. This looks like a good opportunity to get some action happening on the local map. So I will write algorithms to put precious metals and whatnot on mountain maps, and the Dwarves will go nuts and mine those bad boys. Oh the maps will be 2D tho. I mean cmon there's like 2 million local maps, how am I gonna store z-levels lol.
