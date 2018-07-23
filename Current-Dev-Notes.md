@@ -1,3 +1,5 @@
+Random unorganised notes
+
 The current focus is to get resources placed down on the map, and to program some basic AI to make use of them. Additionally I will also make Tribes put down some artifacts.
 
 Once these features are implemented, I think I will consider that a milestone.
@@ -123,3 +125,15 @@ Wow 21 is a big number. Anyway I am thinking about the next logical thing to wor
 I'm working on very basic loading and saving. For now just being able to load/save a generated world. This should be easy enough because it will be mostly just terrain values. Later on it will get a bit confusing when I need to save links between objects. I can do this by using ID values... But I'll need to write code to convert between pointers and IDs. It shouldn't be too crazy hard but it'll take some work.
 
 Local maps all get their own savefile. This is probably the best way, because I won't need to be scanning through one huge file.
+
+# Local Map ideas
+
+Local maps should have interesting features. Some ideas:
+
+* Caves - Should lead to the subterranean layer.
+* Ruins
+* Ancient artifacts
+* Elevation - Maybe 3 different types
+* Rocks/flora/trees
+* Creatures
+* Any terrain improvements should be visible on local map.
