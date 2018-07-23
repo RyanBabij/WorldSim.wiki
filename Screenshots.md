@@ -8,3 +8,6 @@ A view of tribal territory, and also sites where battles took place:
 
 HMM
 ![WorldObject testing](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/2018-07-13-HMMc.png)
+
+🤔🤔🤔
+![WorldObject testing](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/HMM2.gif)
