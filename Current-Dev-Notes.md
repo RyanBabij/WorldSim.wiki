@@ -145,6 +145,8 @@ Mountains will function as barriers on the world map, creating strategic chokepo
 
 Different mountains will have different heights. Smaller mountains will basically just take up less of the local map. This game places a combination of individual mountains and mountain ranges. On the global map, some units may be able to travel over mountain tiles (basically mountain infantry, or in this game maybe something like Dwarven mercenaries). Also, some generals may have a special ability to move their army over mountains (think Hannibal).
 
+Mountain ranges will be much more difficult to travel through, because obviously there's going to be more mountain tiles to travel over.
+
 Anyway I don't expect it to be an amazing killer feature, but this is what I'm planning on implementing soon.
 
 Since all of this will be on the surface, the Dwarves will likely use the subterranean layer (which I haven't implemented yet). The Dwarves will have an entrance to their fort near the base of the mountain, and pressing tab will switch the view from a view of the mountain to a view of the fort. I think it will look a bit like Dwarf Fortress when it was 2D, basically just solid rock which the Dwarves can carve out any blueprint they want. It'll make it easier for me that way.
