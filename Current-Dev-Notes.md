@@ -143,6 +143,8 @@ I've made a fair bit of progress with local maps. Currently you can generate and
 
 Mountains will function as barriers on the world map, creating strategic chokepoints. However on the local map it will generally be possible to travel across these tiles. However it will not be easy or safe to do so. Basically I'm thinking the map will contain a lot of barriers like cliff-faces and rocks, and also dangerous events like rockslides. However it should be possible to navigate around these obstacles to reach the summit, which basically will be the middle of the map. Certain equipment like a climbing rope might make things easier.
 
+Different mountains will have different heights. Smaller mountains will basically just take up less of the local map. This game places a combination of individual mountains and mountain ranges. On the global map, some units may be able to travel over mountain tiles (basically mountain infantry, or in this game maybe something like Dwarven mercenaries). Also, some generals may have a special ability to move their army over mountains (think Hannibal).
+
 Anyway I don't expect it to be an amazing killer feature, but this is what I'm planning on implementing soon.
 
 Since all of this will be on the surface, the Dwarves will likely use the subterranean layer (which I haven't implemented yet). The Dwarves will have an entrance to their fort near the base of the mountain, and pressing tab will switch the view from a view of the mountain to a view of the fort. I think it will look a bit like Dwarf Fortress when it was 2D, basically just solid rock which the Dwarves can carve out any blueprint they want. It'll make it easier for me that way.
