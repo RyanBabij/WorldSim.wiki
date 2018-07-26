@@ -151,7 +151,8 @@ Anyway I don't expect it to be an amazing killer feature, but this is what I'm p
 
 Since all of this will be on the surface, the Dwarves will likely use the subterranean layer (which I haven't implemented yet). The Dwarves will have an entrance to their fort near the base of the mountain, and pressing tab will switch the view from a view of the mountain to a view of the fort. I think it will look a bit like Dwarf Fortress when it was 2D, basically just solid rock which the Dwarves can carve out any blueprint they want. It'll make it easier for me that way.
 
-#Elevation
+# Elevation
+
 Elevation is a tricky one when you're making a top-down 2D game. In 3D you can just look at something and immediately have an idea of how high it is. In 2D there's not an easy way to do this. So this tempts me to simply remove elevation altogether. However, elevation is an important part of natural environments, and can make them more interesting. I could make it so that moving uphill will tire a character out faster, and therefore they will want to avoid it. Elevation is also very important in battles. Attacking downhill allows you to attack a person's head more easily, and you can swing down with more force.
 
 One option is applying a white filter to tiles which are at a higher elevation. So basically higher tiles will look lighter. Another option is putting little arrow indicators on tiles to indicate which direction is uphill. Possibly both at once will be ideal. I don't want it to be too complex though. Only particularly steep areas will provide these indications.
