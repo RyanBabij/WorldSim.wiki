@@ -158,3 +158,5 @@ Elevation is a tricky one when you're making a top-down 2D game. In 3D you can j
 One option is applying a white filter to tiles which are at a higher elevation. So basically higher tiles will look lighter. Another option is putting little arrow indicators on tiles to indicate which direction is uphill. Possibly both at once will be ideal. I don't want it to be too complex though. Only particularly steep areas will provide these indications.
 
 Anyways I'll try to apply a heightmap fractal to the local maps and see what happens.
+
+Okay. A shading system works okay for relatively flat ground. However for a mountain the shading system simply isn't going to work. Therefore there will need to be a contour or slope indicator system.
