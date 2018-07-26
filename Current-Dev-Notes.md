@@ -159,4 +159,4 @@ One option is applying a white filter to tiles which are at a higher elevation. 
 
 Anyways I'll try to apply a heightmap fractal to the local maps and see what happens.
 
-Okay. A shading system works okay for relatively flat ground. However for a mountain the shading system simply isn't going to work. Therefore there will need to be a contour or slope indicator system.
+Okay. A shading system works okay for relatively flat ground. However for a mountain the shading system simply isn't going to work. Therefore there will need to be a contour or slope indicator system. I think for now I'll stick with the basic shading system and work on the other bit later.
