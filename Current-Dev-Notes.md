@@ -160,3 +160,6 @@ One option is applying a white filter to tiles which are at a higher elevation. 
 Anyways I'll try to apply a heightmap fractal to the local maps and see what happens.
 
 Okay. A shading system works okay for relatively flat ground. However for a mountain the shading system simply isn't going to work. Therefore there will need to be a contour or slope indicator system. I think for now I'll stick with the basic shading system and work on the other bit later.
+
+# Adventurer mode
+Currently I'm working on making it so that you can possess a character and then move them around the map. I think this will be a good start for local map interaction. It turns out I need to update the WorldViewer to support this. There is no code for centering on local tiles, only on world tiles. It might take a bit of work to fix that. After that, a new interface must be designed for adventurer mode. But to start out it could just be empty. Then I will need to add code to load neighboring local maps, so the player will be able to seamlessly explore the entire world. Then I will probably be able to work on basic NPC stuff. There's a lot of difficult stuff there, so this might take a while. Also I will be going overseas soon, so things might be disrupted for a while.
