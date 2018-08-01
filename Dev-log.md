@@ -1,3 +1,7 @@
+01/08/2018
+
+Currently on holiday so work might be a bit slow for a while.
+
 15/07/2018
 
 Human tribes are now splitting up and exploring the map. It's working pretty well. You can generate a map with a single Human tribe and it will expand and split into smaller tribes until the landmass is full. I am running into some kind of slowdown for maps bigger than 257, even after limiting population. I suspect territory handling needs to be improved. Also tribes are randomly going down to population 0. I added code to garbage collect them, and their territory will just suddenly pop out of existence. I'm guessing it has something to do with old code for food handling.
