@@ -169,3 +169,5 @@ Currently I'm working on making it so that you can possess a character and then 
 Okay first it seems I must get local maps working better. No point controlling a character if there isn't any defined place for the character to be. So I will work on that. Basically code for spawning Characters into the local map when you load a tile with a tribe on it. This raises some issues, because I want to limit abstraction as much as possible, however simulating millions of characters at a time on all of the local maps will not be possible. I will need to come up with a system to simulate the characters as much as possible without using too much CPU. For now I will simply be spawning in the Characters as they are needed.
 
 I did successfully port local map code into the Local_Map class. This is cool because now World has a vector of Local_Maps, and multiple Local_Maps may be simulated at once. Whenever I want to simulate a local map, I can simply generate it and push it onto the vector. Well I think it's cool anyway.
+
+I should also update my website lol, I haven't touched that thing in years.
