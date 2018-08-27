@@ -163,3 +163,7 @@ Okay. A shading system works okay for relatively flat ground. However for a moun
 
 # 0.0.31 Adventurer mode
 Currently I'm working on making it so that you can possess a character and then move them around the map. I think this will be a good start for local map interaction. It turns out I need to update the WorldViewer to support this. There is no code for centering on local tiles, only on world tiles. It might take a bit of work to fix that. After that, a new interface must be designed for adventurer mode. But to start out it could just be empty. Then I will need to add code to load neighboring local maps, so the player will be able to seamlessly explore the entire world. Then I will probably be able to work on basic NPC stuff. There's a lot of difficult stuff there, so this might take a while. Also I will be going overseas soon, so things might be disrupted for a while.
+
+# 0.0.34 Local Maps
+
+Okay first it seems I must get local maps working better. No point controlling a character if there isn't any defined place for the character to be. So I will work on that. Basically code for spawning Characters into the local map when you load a tile with a tribe on it. This raises some issues, because I want to limit abstraction as much as possible, however simulating millions of characters at a time on all of the local maps will not be possible. I will need to come up with a system to simulate the characters as much as possible without using too much CPU. For now I will simply be spawning in the Characters as they are needed.
