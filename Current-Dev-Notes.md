@@ -171,3 +171,7 @@ Okay first it seems I must get local maps working better. No point controlling a
 I did successfully port local map code into the Local_Map class. This is cool because now World has a vector of Local_Maps, and multiple Local_Maps may be simulated at once. Whenever I want to simulate a local map, I can simply generate it and push it onto the vector. Well I think it's cool anyway.
 
 I should also update my website lol, I haven't touched that thing in years.
+
+# 0.0.35: WorldObject_Tree
+
+I am working on vegetation spawning. However for now everything is static: Trees can't grow over time. In order to fix this, must implement logic ticks on local maps. However the big catch is that local maps are not always in memory. They are loaded in when they are needed, and then must be saved to HDD when they aren't needed anymore. Saving/loading of local maps is what needs to be done next.
