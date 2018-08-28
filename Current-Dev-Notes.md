@@ -174,4 +174,4 @@ I should also update my website lol, I haven't touched that thing in years.
 
 # 0.0.35: WorldObject_Tree
 
-I am working on vegetation spawning. However for now everything is static: Trees can't grow over time. In order to fix this, must implement logic ticks on local maps. However the big catch is that local maps are not always in memory. They are loaded in when they are needed, and then must be saved to HDD when they aren't needed anymore. Saving/loading of local maps is what needs to be done next.
+I am working on vegetation spawning. However for now everything is static: Trees can't grow over time. In order to fix this, must implement logic ticks on local maps. However the big catch is that local maps are not always in memory. They are loaded in when they are needed, and then must be saved to HDD when they aren't needed anymore. Saving/loading of local maps is what needs to be done next. This kind of work sucks because progress isn't very visible. I think I'll make a release and then get on with this part.
