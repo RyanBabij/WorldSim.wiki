@@ -164,7 +164,7 @@ Okay. A shading system works okay for relatively flat ground. However for a moun
 # 0.0.31 Adventurer mode
 Currently I'm working on making it so that you can possess a character and then move them around the map. I think this will be a good start for local map interaction. It turns out I need to update the WorldViewer to support this. There is no code for centering on local tiles, only on world tiles. It might take a bit of work to fix that. After that, a new interface must be designed for adventurer mode. But to start out it could just be empty. Then I will need to add code to load neighboring local maps, so the player will be able to seamlessly explore the entire world. Then I will probably be able to work on basic NPC stuff. There's a lot of difficult stuff there, so this might take a while. Also I will be going overseas soon, so things might be disrupted for a while.
 
-# 0.0.34 Local Maps
+# 0.0.034 Local Maps
 
 Okay first it seems I must get local maps working better. No point controlling a character if there isn't any defined place for the character to be. So I will work on that. Basically code for spawning Characters into the local map when you load a tile with a tribe on it. This raises some issues, because I want to limit abstraction as much as possible, however simulating millions of characters at a time on all of the local maps will not be possible. I will need to come up with a system to simulate the characters as much as possible without using too much CPU. For now I will simply be spawning in the Characters as they are needed.
 
@@ -172,8 +172,12 @@ I did successfully port local map code into the Local_Map class. This is cool be
 
 I should also update my website lol, I haven't touched that thing in years.
 
-# 0.0.35: WorldObject_Tree
+# 0.0.035: WorldObject_Tree
 
 I am working on vegetation spawning. However for now everything is static: Trees can't grow over time. In order to fix this, must implement logic ticks on local maps. However the big catch is that local maps are not always in memory. They are loaded in when they are needed, and then must be saved to HDD when they aren't needed anymore. Saving/loading of local maps is what needs to be done next. Oh, loading/saving of global maps also needs to be done.
 
 This kind of work sucks because progress isn't very visible. I think I'll make a release and then get on with this part.
+
+# 0.0.036: Loading/Saving (Release)
+
+Made the release and now will work on loading/saving. First I will make it so that you can load a world on the Generator menu. After that I will need to make it so that local maps can be saved and loaded. Then I guess I will need to make it so you can load save a game in the Simulator. Complicated stuff.
