@@ -181,3 +181,7 @@ This kind of work sucks because progress isn't very visible. I think I'll make a
 # 0.0.036: Loading/Saving (Release)
 
 Made the release and now will work on loading/saving. First I will make it so that you can load a world on the Generator menu. After that I will need to make it so that local maps can be saved and loaded. Then I guess I will need to make it so you can load save a game in the Simulator. Complicated stuff.
+
+# 0.0.037: Loading/Saving
+
+Currently to load a world you must manually type in the name of the world and then click "load world". It's a strange system which exists because I don't feel like writing yet another menu to list all save files. I'll do that at some point. Anyway I think the best way to manage save file data is to write a class to handle it. I have some strange thing called "GaroDataFileManager" which I wrote ages ago, but it's not really functional. I'll have to write a new one.
