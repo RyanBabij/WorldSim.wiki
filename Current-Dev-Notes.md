@@ -185,3 +185,7 @@ Made the release and now will work on loading/saving. First I will make it so th
 # 0.0.037: Loading/Saving
 
 Currently to load a world you must manually type in the name of the world and then click "load world". It's a strange system which exists because I don't feel like writing yet another menu to list all save files. I'll do that at some point. Anyway I think the best way to manage save file data is to write a class to handle it. I have some strange thing called "GaroDataFileManager" which I wrote ages ago, but it's not really functional. I'll have to write a new one.
+
+# 0.0.038: Loading/Saving
+
+I have been trying to come up with a decent system for loading/saving objects. I tried to come up with some dynamic way of generating save data so that I only need to call something like world.save(). However this might not be ideal. If all of the save data becomes nested inside of each other, then it must all be loaded into memory before being written. This could cause big problems. Therefore I should break up the saving into different functions.
