@@ -189,3 +189,5 @@ Currently to load a world you must manually type in the name of the world and th
 # 0.0.038: Loading/Saving
 
 I have been trying to come up with a decent system for loading/saving objects. I tried to come up with some dynamic way of generating save data so that I only need to call something like world.save(). However this might not be ideal. If all of the save data becomes nested inside of each other, then it must all be loaded into memory before being written. This could cause big problems. Therefore I should break up the saving into different functions.
+
+At least having a uid for every object might be a good idea. Using pointer addresses for ids could be a problem if an object is moved in memory for some reason.
