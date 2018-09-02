@@ -191,3 +191,9 @@ Currently to load a world you must manually type in the name of the world and th
 I have been trying to come up with a decent system for loading/saving objects. I tried to come up with some dynamic way of generating save data so that I only need to call something like world.save(). However this might not be ideal. If all of the save data becomes nested inside of each other, then it must all be loaded into memory before being written. This could cause big problems. Therefore I should break up the saving into different functions.
 
 At least having a uid for every object might be a good idea. Using pointer addresses for ids could be a problem if an object is moved in memory for some reason.
+
+# 0.0.039: Loading/Saving
+
+Okay I have settled on a decent setup for loading/saving. Initially I was hoping that I would only need to save the seed, and everything could be regenerated from that, but yeah that's not gonna happen lol. Better to allow customisation anyway. People will be able to procedurally generate worlds, and then manually put in special stuff. Might be cool. I also want to test the system by making an earth map.
+
+Oh and some map data will be saved in PNG format. I don't know why I moved away from that in the first place. People can then easily make custom maps using image editing software.
