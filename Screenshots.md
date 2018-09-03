@@ -14,3 +14,7 @@ HMM
 
 🤔🤔🤔
 ![WorldObject testing](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/HMM2.gif)
+
+You can import custom maps too. Here I have imported a map of earth... Wait no
+
+![Screenshot of upside-down earth map](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/03-09-2018-Earthc.png)
