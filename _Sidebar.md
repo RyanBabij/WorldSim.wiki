@@ -44,6 +44,7 @@
 * [[Current Dev Notes]]
    * [[Save File Notes]]
    * [[Asynchronous Simulation]]
+   * [[Object Interaction]]
 * [[News]]
 
 # External stuff
