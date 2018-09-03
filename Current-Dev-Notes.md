@@ -202,7 +202,7 @@ Okay I've got png importing happening. Still needs a lot of work but here you ca
 
 ![Screenshot of upside-down earth map](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/03-09-2018-Earthc.png)
 
-#0.0.040: World_Viewer and Loading/Saving
+# 0.0.040: World_Viewer and Loading/Saving
 
 In addition to the loading/saving, I'm also working on getting the World_Viewer to work with local tiles. World_Viewer does a lot of confusing math to figure out how to offset everything, scrolling, zooming, etc... Now I get to do more of that. World_Viewer was not designed for local tiles, but fortunately it uses decimals... So to center on a local tile, I just add fractions to it. Seems to be working okay so far.
 
