@@ -201,3 +201,4 @@ Oh and some map data will be saved in PNG format. I don't know why I moved away 
 Okay I've got png importing happening. Still needs a lot of work but here you can see I've imported a map of earth... Wait no
 
 ![Screenshot of upside-down earth map](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/03-09-2018-Earthc.png)
+
