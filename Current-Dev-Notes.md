@@ -197,3 +197,7 @@ At least having a uid for every object might be a good idea. Using pointer addre
 Okay I have settled on a decent setup for loading/saving. Initially I was hoping that I would only need to save the seed, and everything could be regenerated from that, but yeah that's not gonna happen lol. Better to allow customisation anyway. People will be able to procedurally generate worlds, and then manually put in special stuff. Might be cool. I also want to test the system by making an earth map.
 
 Oh and some map data will be saved in PNG format. I don't know why I moved away from that in the first place. People can then easily make custom maps using image editing software.
+
+Okay I've got png importing happening. Still needs a lot of work but here you can see I've imported a map of earth... Wait shit.
+
+![Screenshot of upside-down earth map](https://raw.githubusercontent.com/RyanBabij/WorldSim/master/doc/03-09-2018-Earthc.png)
