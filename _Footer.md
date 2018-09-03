@@ -1,1 +1,1 @@
-Copyright of me
+Public domain I guess
