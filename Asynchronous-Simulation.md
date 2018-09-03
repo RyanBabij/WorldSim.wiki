@@ -1,0 +1,5 @@
+Apparently it's not just a word I made up 5 minutes ago.
+
+In order to simulate such a large amount of... world... I will need to make use of many different techniques. In addition to multi-threading and file swapping, I'll need to also develop algorithms which allow for asynchronous simulation of the world.
+
+It is not possible to hold all of the world in memory at once, therefore local maps will need to be loaded into memory and then simulated for a certain duration, then unloaded, then another map must be loaded in and simulated. So what happens if an NPC moves from one tile to another? Special algorithms must be developed to handle this.
