@@ -207,3 +207,7 @@ Okay I've got png importing happening. Still needs a lot of work but here you ca
 In addition to the loading/saving, I'm also working on getting the World_Viewer to work with local tiles. World_Viewer does a lot of confusing math to figure out how to offset everything, scrolling, zooming, etc... Now I get to do more of that. World_Viewer was not designed for local tiles, but fortunately it uses decimals... So to center on a local tile, I just add fractions to it. Seems to be working okay so far.
 
 I want to get local map stuff working so that I can start work on the adventure mode. I want to make a fun test map which will just have random features I want to put in the full game eventually.
+
+# 0.0.045: Menu management
+
+I'm currently working on the complete mess of a menu system I designed. I used to go with a hierarchical approach. This causes problems when suddenly you have submenus inside of submenus, and you need a million flags to figure out what is actually supposed to be rendering. I am switching to a simpler system where all menus are available at any time and only one can be active.
