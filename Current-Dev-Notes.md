@@ -211,3 +211,7 @@ I want to get local map stuff working so that I can start work on the adventure 
 # 0.0.045: Menu management
 
 I'm currently working on the complete mess of a menu system I designed. I used to go with a hierarchical approach. This causes problems when suddenly you have submenus inside of submenus, and you need a million flags to figure out what is actually supposed to be rendering. I am switching to a simpler system where all menus are available at any time and only one can be active.
+
+# 0.0.050: Menu management
+
+Changes are now done, and Adventure Mode menu has been added in and is functional. Now I can work on adding Adventure Mode features. Basically I want to make it so you can select a character and then wander around the map.
