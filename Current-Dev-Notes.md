@@ -215,3 +215,7 @@ I'm currently working on the complete mess of a menu system I designed. I used t
 # 0.0.050: Menu management
 
 Changes are now done, and Adventure Mode menu has been added in and is functional. Now I can work on adding Adventure Mode features. Basically I want to make it so you can select a character and then wander around the map.
+
+# 0.0.051: Adventure Mode
+
+Woo, the World Viewer can now center on the Character. I just need to add in the ability to move them around the map and things should be pretty cool. Once I have added basic Adventure Mode features, and also gotten load/save to a point of not crashing, I will consider a release and increment to 0.1.
