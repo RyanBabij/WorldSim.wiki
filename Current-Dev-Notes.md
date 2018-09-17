@@ -219,3 +219,11 @@ Changes are now done, and Adventure Mode menu has been added in and is functiona
 # 0.0.051: Adventure Mode
 
 Woo, the World Viewer can now center on the Character. I just need to add in the ability to move them around the map and things should be pretty cool. Once I have added basic Adventure Mode features, and also gotten load/save to a point of not crashing, I will consider a release and increment to 0.1.
+
+# 0.0.053: Adventure Mode
+It's now possible to move your character around a local map, but not beyond the local map boundaries. I will work on expanding that. I have pulled out load/save functionality so I can make another release soon.
+
+I have noticed World Generation has multiple memory leaks. I patched some small ones but there seems to be a significant one hidden somewhere. I will have to patch them soon. However it's only a problem if you generate a lot of worlds.
+
+# 0.0.054: Memory leak fix
+Okay I found the bad memory leak. There's a small one which leaks maybe 10 KB per worldgen. Oh well it's good enough for now.
