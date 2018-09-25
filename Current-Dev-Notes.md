@@ -227,3 +227,6 @@ I have noticed World Generation has multiple memory leaks. I patched some small 
 
 # 0.0.054: Memory leak fix
 Okay I found the bad memory leak. There's a small one which leaks maybe 10 KB per worldgen. Oh well it's good enough for now.
+
+# 0.0.056: Memory leak fix. Crash fix. Adventure mode.
+I been thinking about the GUI for Adventure mode. Mostly how to lay out the inventory. Probably I will want to put in some character customisation stuff too. Like hair and outfits or whatevs. Also I need to put in basic world interaction. Like chop down trees and build a house or something. Oh also I go to Germany next week so might not have much time for this project for a bit.
