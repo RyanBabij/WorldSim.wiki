@@ -1,1 +1,1 @@
-License : CC0
+License: CC0
