@@ -1,1 +1,1 @@
-Public domain I guess
+![Public domain](https://en.wikipedia.org/wiki/Public_Domain_Mark#/media/File:Public_Domain_Mark_button.svg)
