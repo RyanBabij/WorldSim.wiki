@@ -45,6 +45,7 @@
    * [[Save File Notes]]
    * [[Asynchronous Simulation]]
    * [[Object Interaction]]
+   * [[Line of sight]]
 * [[News]]
 
 # External stuff
