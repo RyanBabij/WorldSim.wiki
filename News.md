@@ -8,7 +8,7 @@ I learned that I was not including a DLL which was required for most users. Now 
 
 Right now I am confident with progress, and I feel like it is a good time to start implementing gameplay features. I want to implement collision, basic interaction, and make the worlds more interesting to explore.
 
-WorldSim currently has 9,204 LOC. And the WildCat library has 16,835 LOC of original code.
+WorldSim currently has 9,204 LOC. And the Wildcat library has 16,835 original LOC.
 
 15/02/2019
 
