@@ -4,6 +4,7 @@
 * [[Features]]
 * [[Screenshots]]
 * [[License]]
+* [[News]]
 
 # [[Code Documentation]]
 
@@ -46,7 +47,6 @@
    * [[Asynchronous Simulation]]
    * [[Object Interaction]]
    * [[Fog of war]]
-* [[News]]
 
 # External stuff
 
