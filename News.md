@@ -8,6 +8,8 @@ The main focus will be object interaction. However exploration, conversation and
 
 Load/Save probably won't be implemented for a while because I would have to update it everytime I add features.
 
+***
+
 20/02/2019
 
 I've finished a huge chunk of work getting Adventure Mode working, and it looks pretty good. Just need gameplay now. I also spent a few hours upgrading MinGW GCC from 7.2.0 to 8.2.0. Unfortunately when I benchmarked it, 8.2.0 was actually 1% slower. I am not in a hurry to adopt it, but it's there if I need it. 8.2.0 makes some experimental stuff standard, and also I believe we're now moving into a standard system for threading. It's a good thing I didn't implement too much threading yet, because that would be a pain to update.
@@ -20,17 +22,25 @@ Right now I am confident with progress, and I feel like it is a good time to sta
 
 WorldSim currently has 9,204 LOC. And the Wildcat library has 16,835 original LOC.
 
+***
+
 15/02/2019
 
 Okay I'm back for realsies this time. And it's the day after Valentines. COINCIDENCE???? Yes
+
+***
 
 27/08/2018
 
 Okay I'm back. Feeling lazy tho lol. Hopefully will be able to get back into things. Working on local map stuff.
 
+***
+
 01/08/2018
 
 Currently on holiday so work might be a bit slow for a while.
+
+***
 
 15/07/2018
 
