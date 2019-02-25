@@ -1,3 +1,13 @@
+25/02/2019
+
+I made very good progress on Adventure Mode since the 15th. I implemented line of sight, collision and dynamic map loading. You can walk around the entire world without any problems, and you can pick up and drop items. I also implemented a basic conversation menu. Tonight I've been working on object interactions. This can be a sticking point with some projects, but I think I've got it figured out well enough. I'm still trying to move towards a basic gameplay loop, but once I implement a couple of object interactions like woodchopping and fishing, then I could be close to a 0.1 Alpha release.
+
+I haven't been able to get it to crash all week, which is great news because it was unstable prior to the bugfix releases. I also stress-tested World Generator and it seems like there isn't any memory leak like I feared. Memory increases for a few minutes then stops. There might just be some internal caching or something.
+
+The main focus will be object interaction. However exploration, conversation and AI will probably also need some work. And finally I should probably improve the presentation before 0.1, for example by making the NPCs wear clothes instead of running around naked. I still can't think of a proper name for this game, but I guess something will come up eventually.
+
+Load/Save probably won't be implemented for a while because I would have to update it everytime I add features.
+
 20/02/2019
 
 I've finished a huge chunk of work getting Adventure Mode working, and it looks pretty good. Just need gameplay now. I also spent a few hours upgrading MinGW GCC from 7.2.0 to 8.2.0. Unfortunately when I benchmarked it, 8.2.0 was actually 1% slower. I am not in a hurry to adopt it, but it's there if I need it. 8.2.0 makes some experimental stuff standard, and also I believe we're now moving into a standard system for threading. It's a good thing I didn't implement too much threading yet, because that would be a pain to update.
