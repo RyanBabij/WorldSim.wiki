@@ -1,3 +1,9 @@
+02/03/2019
+
+I've just about finished implementing the object interaction framework. Now I can go ahead and start coding the item interactions, which includes things like eating them and hitting people with them. There is still a lot of work to do before 0.1, but I'm getting there.
+
+I somehow got LLVM working. There were some new errors and warnings which were quite useful. LLVM compiles about twice as fast as GCC, which is great for debug builds. The rendering seems to be slightly slower, so I'll still be using GCC for releases. However I'll be keeping an eye on it.
+
 25/02/2019
 
 I made very good progress on Adventure Mode since the 15th. I implemented line of sight, collision and dynamic map loading. You can walk around the entire world without any problems, and you can pick up and drop items. I also implemented a basic conversation menu. Tonight I've been working on object interactions. This can be a sticking point with some projects, but I think I've got it figured out well enough. I'm still trying to move towards a basic gameplay loop, but once I implement a couple of object interactions like woodchopping and fishing, then I could be close to a 0.1 Alpha release.
